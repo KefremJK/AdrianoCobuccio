@@ -10,7 +10,7 @@ RETURN
 (
     SELECT
         T.Id_Transacao, T.Numero_Cartao, T.Valor_Transacao, T.Data_Transacao
-        , (SELECT dbo.Func_CalculaCategoria(TRANSAC.Valor_Transacao)) AS Categoria
+        , (SELECT dbo.Func_CalculaCategoria(T.Valor_Transacao)) AS Categoria
     FROM
         TRANSAC T
     WHERE 
