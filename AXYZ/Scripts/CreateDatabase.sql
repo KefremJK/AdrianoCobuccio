@@ -1,0 +1,5 @@
+
+IF NOT EXISTS (SELECT name FROM sys.databases WHERE name = 'DBAXYZ')
+BEGIN
+    CREATE DATABASE DBAXYZ;
+END;

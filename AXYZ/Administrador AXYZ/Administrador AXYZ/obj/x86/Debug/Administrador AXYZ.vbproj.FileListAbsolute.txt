@@ -1,0 +1,9 @@
+C:\Projetos\AXYZ\Administrador AXYZ\Administrador AXYZ\bin\Debug\Administrador AXYZ.exe
+C:\Projetos\AXYZ\Administrador AXYZ\Administrador AXYZ\bin\Debug\Administrador AXYZ.pdb
+C:\Projetos\AXYZ\Administrador AXYZ\Administrador AXYZ\bin\Debug\Administrador AXYZ.xml
+C:\Projetos\AXYZ\Administrador AXYZ\Administrador AXYZ\obj\x86\Debug\Administrador_AXYZ.frmCadTransacoes.resources
+C:\Projetos\AXYZ\Administrador AXYZ\Administrador AXYZ\obj\x86\Debug\Administrador_AXYZ.Resources.resources
+C:\Projetos\AXYZ\Administrador AXYZ\Administrador AXYZ\obj\x86\Debug\Administrador AXYZ.vbproj.GenerateResource.Cache
+C:\Projetos\AXYZ\Administrador AXYZ\Administrador AXYZ\obj\x86\Debug\Administrador AXYZ.exe
+C:\Projetos\AXYZ\Administrador AXYZ\Administrador AXYZ\obj\x86\Debug\Administrador AXYZ.xml
+C:\Projetos\AXYZ\Administrador AXYZ\Administrador AXYZ\obj\x86\Debug\Administrador AXYZ.pdb
